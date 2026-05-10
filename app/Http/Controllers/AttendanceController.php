@@ -1,5 +1,8 @@
 <?php
 
+//hello jbmacs
+
+
 namespace App\Http\Controllers;
 
 use App\Models\Attendance;
